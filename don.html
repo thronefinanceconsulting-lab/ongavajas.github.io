@@ -1,0 +1,1869 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Arbre de Vie - Faire un Don</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .hero-bg-don {
+            background-image: url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1920&q=80');
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-logo">
+            <img src="https://i.postimg.cc/50qckcX4/Sans-titre-3.png" alt="Logo ONG Arbre de Vie">
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">ACCUEIL</a>
+            <a href="programmes.html">NOS PROGRAMMES</a>
+            <a href="actualites.html">NOS ACTUALITES</a>
+            <a href="blog.html">BLOG</a>
+            <a href="adhesion.html">ADHESION</a>
+            <a href="galerie.html">GALERIE</a>
+            <a href="contact.html">CONTACTE</a>
+        </nav>
+        <a href="denoncer.html" class="header-cta">Dénoncer une Atteinte à vos Droits</a>
+    </header>
+
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Rechercher sur le site...">
+        <button id="searchButton">🔍 Rechercher</button>
+    </div>
+
+    <div class="cta-buttons-fixed">
+        <a href="partenaire.html" class="cta-btn">🤝 Devenez Partenaire</a>
+        <a href="don.html" class="cta-btn donate">❤️ Faire un Don</a>
+    </div>
+
+    <section class="hero hero-bg-don">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">❤️ Faire un Don</div>
+            <h1 class="hero-title">
+                DONNEZ NOUS <span>de la force</span>
+            </h1>
+            <p class="hero-subtitle">Une place vous attend sous l'Arbre de Vie.</p>
+            <div class="breadcrumb">Accueil > Faire un Don</div>
+        </div>
+    </section>
+
+    <main class="main-content"><!-- ================================================================
+     ONG AV/AJAS — MAIN CONTENT : PAGE "FAIRE UN DON"
+     Bloc monofichier — À insérer entre <main class="main-content"> et </main>
+     dans le fichier pages/don.html
+     ================================================================ -->
+
+<!-- ============================================================
+     STYLES INTÉGRÉS — EXCLUSIFS À LA PAGE DON
+     ============================================================ -->
+<style>
+
+  /* -------------------------------------------------------
+     IMPORTS GOOGLE FONTS
+     ------------------------------------------------------- */
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700;800;900&display=swap');
+
+  /* -------------------------------------------------------
+     VARIABLES LOCALES (hérite du style.css parent)
+     ------------------------------------------------------- */
+  :root {
+    --don-vert:       #27ae60;
+    --don-vert-f:     #1a7a45;
+    --don-vert-c:     #d4edda;
+    --don-orange:     #f39c12;
+    --don-or:         #f1c40f;
+    --don-blanc:      #ffffff;
+    --don-gris:       #f4f6f4;
+    --don-texte:      #2c3e2d;
+    --don-ombre:      0 8px 40px rgba(39,174,96,0.13);
+    --don-radius:     16px;
+    --don-transition: 0.35s cubic-bezier(.4,0,.2,1);
+  }
+
+  /* -------------------------------------------------------
+     ANIMATIONS KEYFRAMES
+     ------------------------------------------------------- */
+  @keyframes don-fadeUp {
+    from { opacity: 0; transform: translateY(48px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes don-fadeLeft {
+    from { opacity: 0; transform: translateX(-60px); }
+    to   { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes don-fadeRight {
+    from { opacity: 0; transform: translateX(60px); }
+    to   { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes don-zoomIn {
+    from { opacity: 0; transform: scale(0.85); }
+    to   { opacity: 1; transform: scale(1); }
+  }
+  @keyframes don-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(39,174,96,0.45); }
+    50%       { box-shadow: 0 0 0 14px rgba(39,174,96,0); }
+  }
+  @keyframes don-float {
+    0%, 100% { transform: translateY(0px); }
+    50%       { transform: translateY(-10px); }
+  }
+  @keyframes don-shine {
+    0%   { background-position: -200% center; }
+    100% { background-position: 200% center; }
+  }
+  @keyframes don-rotate {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+  }
+  @keyframes don-countUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes don-waveBar {
+    0%, 100% { height: 8px; }
+    50%       { height: 28px; }
+  }
+  @keyframes don-ripple {
+    0%   { transform: scale(1); opacity: 0.5; }
+    100% { transform: scale(2.5); opacity: 0; }
+  }
+
+  /* -------------------------------------------------------
+     CLASSES UTILITAIRES D'ANIMATION AU SCROLL
+     ------------------------------------------------------- */
+  .don-hidden         { opacity: 0; transition: opacity 0.8s ease, transform 0.8s ease; }
+  .don-from-left      { transform: translateX(-60px); }
+  .don-from-right     { transform: translateX(60px); }
+  .don-from-bottom    { transform: translateY(50px); }
+  .don-from-zoom      { transform: scale(0.85); }
+  .don-visible        { opacity: 1 !important; transform: none !important; }
+
+  /* -------------------------------------------------------
+     CONTENEUR PRINCIPAL
+     ------------------------------------------------------- */
+  .don-wrapper {
+    background: #ffffff;
+    font-family: 'Nunito', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* -------------------------------------------------------
+     SECTION 0 — BANDEAU URGENCE ANIMÉ
+     ------------------------------------------------------- */
+  .don-urgence-band {
+    background: linear-gradient(90deg, var(--don-vert-f), var(--don-vert), var(--don-orange), var(--don-vert));
+    background-size: 300% 100%;
+    animation: don-shine 4s linear infinite;
+    padding: 12px 0;
+    text-align: center;
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .don-urgence-band span {
+    margin: 0 16px;
+  }
+
+  /* -------------------------------------------------------
+     SECTION 1 — APPLICATION DE PAIEMENT MOBILE MONEY
+     -------------------------------------------------------
+     Position : TOUT EN HAUT du main content
+     ------------------------------------------------------- */
+  .don-payment-section {
+    background: var(--don-gris);
+    padding: 70px 20px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .don-payment-section::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 320px; height: 320px;
+    background: radial-gradient(circle, rgba(39,174,96,0.12) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .don-payment-section::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 240px; height: 240px;
+    background: radial-gradient(circle, rgba(243,156,18,0.10) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .don-payment-title-block {
+    text-align: center;
+    margin-bottom: 44px;
+  }
+  .don-payment-title-block .don-label {
+    display: inline-block;
+    background: var(--don-vert);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 18px;
+    border-radius: 50px;
+    margin-bottom: 14px;
+    animation: don-pulse 2.5s infinite;
+  }
+  .don-payment-title-block h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+    color: var(--don-vert-f);
+    margin-bottom: 10px;
+  }
+  .don-payment-title-block h2 strong {
+    color: var(--don-orange);
+  }
+  .don-payment-title-block p {
+    color: #555;
+    font-size: 1rem;
+    max-width: 580px;
+    margin: 0 auto;
+  }
+
+  /* App de paiement card */
+  .don-app-card {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.10), 0 4px 16px rgba(39,174,96,0.10);
+    max-width: 780px;
+    margin: 0 auto;
+    overflow: hidden;
+    animation: don-zoomIn 0.8s ease both;
+  }
+
+  /* Onglets méthodes de paiement */
+  .don-tabs {
+    display: flex;
+    background: var(--don-vert-f);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .don-tabs::-webkit-scrollbar { display: none; }
+
+  .don-tab {
+    flex: 1;
+    min-width: 120px;
+    padding: 16px 10px;
+    text-align: center;
+    cursor: pointer;
+    color: rgba(255,255,255,0.7);
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-bottom: 3px solid transparent;
+    transition: all var(--don-transition);
+    white-space: nowrap;
+    user-select: none;
+  }
+  .don-tab:hover { color: #fff; background: rgba(255,255,255,0.08); }
+  .don-tab.active {
+    color: #fff;
+    border-bottom: 3px solid var(--don-or);
+    background: rgba(255,255,255,0.12);
+  }
+  .don-tab .tab-icon { font-size: 1.3rem; display: block; margin-bottom: 4px; }
+
+  /* Contenu des onglets */
+  .don-tab-content { display: none; padding: 36px 40px 32px; }
+  .don-tab-content.active { display: block; animation: don-fadeUp 0.4s ease both; }
+
+  /* Formulaire commun */
+  .don-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 22px;
+  }
+  .don-form-full { grid-column: 1 / -1; }
+
+  .don-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .don-field label {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--don-vert-f);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .don-field input,
+  .don-field select {
+    padding: 13px 16px;
+    border: 2px solid #e8f0e9;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-family: 'Nunito', sans-serif;
+    color: var(--don-texte);
+    background: #fafffe;
+    transition: border-color var(--don-transition), box-shadow var(--don-transition);
+    outline: none;
+  }
+  .don-field input:focus,
+  .don-field select:focus {
+    border-color: var(--don-vert);
+    box-shadow: 0 0 0 4px rgba(39,174,96,0.12);
+  }
+  .don-field input::placeholder { color: #b0bfb2; }
+
+  /* Opérateur selector pills */
+  .don-operator-pills {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .don-op-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: 2px solid #e0e0e0;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: all var(--don-transition);
+    background: #fff;
+    color: #555;
+  }
+  .don-op-pill:hover { border-color: var(--don-vert); color: var(--don-vert-f); }
+  .don-op-pill.selected {
+    border-color: var(--don-vert);
+    background: var(--don-vert-c);
+    color: var(--don-vert-f);
+    box-shadow: 0 2px 12px rgba(39,174,96,0.15);
+  }
+  .don-op-pill .op-emoji { font-size: 1.3rem; }
+
+  /* Bouton soumettre */
+  .don-submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, var(--don-vert-f), var(--don-vert));
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    font-weight: 900;
+    font-family: 'Nunito', sans-serif;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: transform var(--don-transition), box-shadow var(--don-transition);
+    animation: don-pulse 3s infinite;
+  }
+  .don-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(39,174,96,0.4);
+  }
+  .don-submit-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.5s ease;
+  }
+  .don-submit-btn:hover::after { transform: translateX(100%); }
+
+  /* Info sécurité */
+  .don-secure-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    font-size: 0.78rem;
+    color: #888;
+  }
+  .don-secure-badge span { font-size: 1rem; }
+
+  /* Confirmation overlay */
+  .don-confirm-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+  }
+  .don-confirm-overlay.show { display: flex; }
+  .don-confirm-box {
+    background: #fff;
+    border-radius: 20px;
+    padding: 48px 40px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    animation: don-zoomIn 0.4s ease both;
+  }
+  .don-confirm-box .confirm-icon {
+    font-size: 3.5rem;
+    margin-bottom: 16px;
+    animation: don-float 3s ease infinite;
+    display: block;
+  }
+  .don-confirm-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--don-vert-f);
+    margin-bottom: 10px;
+  }
+  .don-confirm-box p { color: #555; margin-bottom: 24px; }
+  .don-confirm-close {
+    background: var(--don-vert);
+    color: #fff;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 50px;
+    font-weight: 800;
+    cursor: pointer;
+    font-size: 0.95rem;
+  }
+
+  /* -------------------------------------------------------
+     SECTION 2 — VIREMENT BANCAIRE
+     ------------------------------------------------------- */
+  .don-bank-section {
+    background: #fff;
+    padding: 70px 20px;
+  }
+  .don-section-header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  .don-section-header .don-tag {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--don-vert-f), var(--don-vert));
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 18px;
+    border-radius: 50px;
+    margin-bottom: 14px;
+  }
+  .don-section-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    color: var(--don-vert-f);
+    margin-bottom: 10px;
+  }
+  .don-section-header h2 em { font-style: italic; color: var(--don-orange); }
+  .don-section-header p { color: #666; font-size: 0.97rem; max-width: 560px; margin: 0 auto; }
+
+  .don-bank-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .don-bank-card {
+    background: linear-gradient(135deg, #f8fff9 0%, #edfbf3 100%);
+    border: 2px solid #c8e6cc;
+    border-radius: var(--don-radius);
+    padding: 32px 28px;
+    position: relative;
+    overflow: hidden;
+    transition: transform var(--don-transition), box-shadow var(--don-transition);
+  }
+  .don-bank-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 48px rgba(39,174,96,0.15);
+  }
+  .don-bank-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 5px; height: 100%;
+    background: linear-gradient(180deg, var(--don-vert-f), var(--don-vert));
+  }
+  .don-bank-card .bank-icon {
+    font-size: 2.4rem;
+    margin-bottom: 16px;
+    animation: don-float 4s ease infinite;
+    display: block;
+  }
+  .don-bank-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    color: var(--don-vert-f);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #a8d5b2;
+  }
+  .don-bank-info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .don-bank-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.88rem;
+  }
+  .don-bank-info-item .info-key {
+    font-weight: 800;
+    color: var(--don-vert-f);
+    min-width: 90px;
+    flex-shrink: 0;
+  }
+  .don-bank-info-item .info-val {
+    color: var(--don-texte);
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    word-break: break-all;
+  }
+  .don-copy-btn {
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px;
+    background: var(--don-vert);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: background var(--don-transition), transform var(--don-transition);
+    font-family: 'Nunito', sans-serif;
+  }
+  .don-copy-btn:hover { background: var(--don-vert-f); transform: scale(1.02); }
+  .don-copy-btn.copied { background: var(--don-orange); }
+
+  /* -------------------------------------------------------
+     SECTION 3 — DÉPÔT MOBILE MONEY (numéros)
+     ------------------------------------------------------- */
+  .don-mobile-section {
+    background: linear-gradient(135deg, #1a7a45 0%, #27ae60 50%, #1a7a45 100%);
+    padding: 70px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .don-mobile-section::before {
+    content: '📱';
+    position: absolute;
+    font-size: 14rem;
+    opacity: 0.05;
+    top: -20px;
+    right: -20px;
+    pointer-events: none;
+  }
+  .don-mobile-section .don-section-header h2 { color: #fff; }
+  .don-mobile-section .don-section-header p  { color: rgba(255,255,255,0.8); }
+  .don-mobile-section .don-tag { background: rgba(255,255,255,0.2); }
+
+  .don-phone-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .don-phone-card {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: var(--don-radius);
+    padding: 28px 32px;
+    text-align: center;
+    color: #fff;
+    min-width: 220px;
+    flex: 1;
+    max-width: 260px;
+    transition: transform var(--don-transition), background var(--don-transition);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+  }
+  .don-phone-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    background: rgba(255,255,255,0.20);
+  }
+  .don-phone-card::after {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.4);
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    opacity: 0;
+  }
+  .don-phone-card:active::after {
+    transform: translate(-50%, -50%) scale(20);
+    opacity: 0;
+    transition: 0s;
+  }
+  .don-phone-card .phone-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+    display: block;
+    animation: don-float 3s ease infinite;
+  }
+  .don-phone-card .phone-operator {
+    font-size: 0.75rem;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--don-or);
+    margin-bottom: 8px;
+  }
+  .don-phone-card .phone-number {
+    font-size: 1.45rem;
+    font-weight: 900;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+  .don-phone-card .phone-name {
+    font-size: 0.82rem;
+    opacity: 0.8;
+  }
+  .don-phone-card .phone-copy-hint {
+    margin-top: 12px;
+    font-size: 0.72rem;
+    opacity: 0.6;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  /* -------------------------------------------------------
+     SECTION 4 — POURQUOI DONNER (impact futur)
+     ------------------------------------------------------- */
+  .don-why-section {
+    background: #fff;
+    padding: 80px 20px;
+  }
+  .don-why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .don-why-card {
+    background: #fff;
+    border-radius: var(--don-radius);
+    padding: 36px 28px;
+    text-align: center;
+    border: 2px solid #e8f0e9;
+    transition: transform var(--don-transition), box-shadow var(--don-transition), border-color var(--don-transition);
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+  }
+  .don-why-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 60px rgba(39,174,96,0.14);
+    border-color: var(--don-vert);
+  }
+  .don-why-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--don-vert-f), var(--don-vert));
+    transform: scaleX(0);
+    transition: transform var(--don-transition);
+    transform-origin: left;
+  }
+  .don-why-card:hover::before { transform: scaleX(1); }
+  .don-why-card .why-icon {
+    font-size: 3rem;
+    margin-bottom: 18px;
+    display: block;
+    animation: don-float 4s ease infinite;
+  }
+  .don-why-card:nth-child(2) .why-icon { animation-delay: 0.5s; }
+  .don-why-card:nth-child(3) .why-icon { animation-delay: 1s; }
+  .don-why-card:nth-child(4) .why-icon { animation-delay: 1.5s; }
+  .don-why-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--don-vert-f);
+    margin-bottom: 12px;
+  }
+  .don-why-card p { font-size: 0.9rem; color: #666; line-height: 1.7; }
+
+  /* -------------------------------------------------------
+     SECTION 5 — CITATION / ENGAGEMENT (image de fond)
+     ------------------------------------------------------- */
+  .don-quote-section {
+    position: relative;
+    padding: 90px 20px;
+    background-image: url('https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=1600&auto=format&fit=crop&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    overflow: hidden;
+  }
+  .don-quote-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(26,122,69,0.88), rgba(39,174,96,0.75));
+  }
+  .don-quote-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+    margin: 0 auto;
+    color: #fff;
+  }
+  .don-quote-content .big-quote {
+    font-size: 6rem;
+    line-height: 0.5;
+    color: rgba(255,255,255,0.25);
+    font-family: Georgia, serif;
+    display: block;
+    margin-bottom: 20px;
+  }
+  .don-quote-content blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.15rem, 2.5vw, 1.7rem);
+    font-style: italic;
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+  .don-quote-content cite {
+    font-size: 0.85rem;
+    font-style: normal;
+    font-weight: 800;
+    color: var(--don-or);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  /* -------------------------------------------------------
+     SECTION 6 — PHOTOS (galerie d'impact)
+     ------------------------------------------------------- */
+  .don-photos-section {
+    background: var(--don-gris);
+    padding: 80px 20px;
+  }
+  .don-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .don-photo-item {
+    border-radius: var(--don-radius);
+    overflow: hidden;
+    aspect-ratio: 4/3;
+    position: relative;
+    cursor: pointer;
+    background: #e0e0e0;
+  }
+  .don-photo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+    display: block;
+  }
+  .don-photo-item:hover img { transform: scale(1.08); }
+  .don-photo-item .photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(26,122,69,0.85) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity var(--don-transition);
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+  .don-photo-item:hover .photo-overlay { opacity: 1; }
+  .don-photo-item.featured {
+    grid-column: span 2;
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+
+  /* -------------------------------------------------------
+     SECTION 7 — TRANSPARENCE & UTILISATION DES DONS
+     ------------------------------------------------------- */
+  .don-transparency-section {
+    background: #fff;
+    padding: 80px 20px;
+  }
+  .don-transparency-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+  .don-transparency-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: var(--don-vert-f);
+    margin-bottom: 18px;
+    line-height: 1.3;
+  }
+  .don-transparency-text h2 em { color: var(--don-orange); }
+  .don-transparency-text p {
+    color: #666;
+    font-size: 0.96rem;
+    line-height: 1.8;
+    margin-bottom: 14px;
+  }
+  .don-usage-bars { display: flex; flex-direction: column; gap: 16px; }
+  .don-usage-bar-item { }
+  .don-usage-bar-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--don-texte);
+  }
+  .don-usage-bar-track {
+    background: #e8f0e9;
+    border-radius: 50px;
+    height: 10px;
+    overflow: hidden;
+  }
+  .don-usage-bar-fill {
+    height: 100%;
+    border-radius: 50px;
+    background: linear-gradient(90deg, var(--don-vert-f), var(--don-vert));
+    width: 0%;
+    transition: width 1.5s cubic-bezier(.4,0,.2,1);
+  }
+  .don-usage-bar-fill.orange { background: linear-gradient(90deg, #e67e22, var(--don-orange)); }
+  .don-usage-bar-fill.gold   { background: linear-gradient(90deg, #d4ac0d, var(--don-or)); }
+
+  /* -------------------------------------------------------
+     SECTION 8 — ENGAGEMENT & VALEURS
+     ------------------------------------------------------- */
+  .don-values-section {
+    background: linear-gradient(135deg, #f8fff9 0%, #edfbf3 100%);
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .don-values-section::before {
+    content: '🌳';
+    position: absolute;
+    font-size: 20rem;
+    opacity: 0.04;
+    bottom: -50px;
+    right: -60px;
+    pointer-events: none;
+  }
+  .don-values-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .don-value-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 24px 22px;
+    background: #fff;
+    border-radius: var(--don-radius);
+    border-left: 4px solid var(--don-vert);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    transition: transform var(--don-transition), box-shadow var(--don-transition);
+  }
+  .don-value-item:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 32px rgba(39,174,96,0.12);
+  }
+  .don-value-item:nth-child(even) { border-left-color: var(--don-orange); }
+  .don-value-item .val-icon { font-size: 2rem; flex-shrink: 0; }
+  .don-value-item h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--don-vert-f);
+    margin-bottom: 6px;
+  }
+  .don-value-item p { font-size: 0.85rem; color: #666; line-height: 1.6; }
+
+  /* -------------------------------------------------------
+     SECTION 9 — FAQ
+     ------------------------------------------------------- */
+  .don-faq-section {
+    background: #fff;
+    padding: 80px 20px;
+  }
+  .don-faq-list {
+    max-width: 780px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .don-faq-item {
+    border: 2px solid #e8f0e9;
+    border-radius: var(--don-radius);
+    overflow: hidden;
+    transition: border-color var(--don-transition);
+  }
+  .don-faq-item.open { border-color: var(--don-vert); }
+  .don-faq-q {
+    padding: 20px 24px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-weight: 700;
+    font-size: 0.97rem;
+    color: var(--don-texte);
+    user-select: none;
+    transition: background var(--don-transition);
+  }
+  .don-faq-q:hover { background: #f0faf2; }
+  .don-faq-item.open .don-faq-q { background: var(--don-vert-c); color: var(--don-vert-f); }
+  .don-faq-arrow {
+    font-size: 1.2rem;
+    transition: transform var(--don-transition);
+    flex-shrink: 0;
+  }
+  .don-faq-item.open .don-faq-arrow { transform: rotate(180deg); }
+  .don-faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.45s ease, padding 0.3s ease;
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.8;
+    padding: 0 24px;
+  }
+  .don-faq-item.open .don-faq-a {
+    max-height: 300px;
+    padding: 16px 24px 22px;
+  }
+
+  /* -------------------------------------------------------
+     SECTION 10 — REMERCIEMENT FINAL
+     ------------------------------------------------------- */
+  .don-thanks-section {
+    background: linear-gradient(135deg, var(--don-vert-f) 0%, #1e9455 50%, var(--don-vert) 100%);
+    padding: 90px 20px;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+  }
+  .don-thanks-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.06) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(255,255,255,0.06) 0%, transparent 50%);
+  }
+  .don-thanks-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  .don-thanks-inner .thanks-emoji {
+    font-size: 4.5rem;
+    display: block;
+    margin-bottom: 20px;
+    animation: don-float 3s ease infinite;
+  }
+  .don-thanks-inner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.6rem, 4vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+  .don-thanks-inner p {
+    font-size: 1.05rem;
+    opacity: 0.88;
+    line-height: 1.8;
+    margin-bottom: 32px;
+  }
+  .don-thanks-cta {
+    display: inline-flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .don-thanks-cta a {
+    display: inline-block;
+    padding: 13px 30px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    transition: transform var(--don-transition), box-shadow var(--don-transition);
+    text-decoration: none;
+  }
+  .don-thanks-cta a:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+  .don-thanks-cta .btn-white  { background: #fff; color: var(--don-vert-f); }
+  .don-thanks-cta .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.6); }
+
+  /* -------------------------------------------------------
+     RESPONSIVE
+     ------------------------------------------------------- */
+  @media (max-width: 768px) {
+    .don-form-grid        { grid-template-columns: 1fr; }
+    .don-tab-content      { padding: 24px 18px; }
+    .don-transparency-inner { grid-template-columns: 1fr; gap: 30px; }
+    .don-photo-item.featured { grid-column: span 1; grid-row: span 1; aspect-ratio: 4/3; }
+    .don-phone-card       { max-width: 100%; }
+    .don-app-card         { border-radius: 16px; }
+  }
+  @media (max-width: 480px) {
+    .don-payment-section  { padding: 48px 14px 56px; }
+    .don-tabs             { font-size: 0.72rem; }
+    .don-tab              { min-width: 90px; padding: 12px 8px; }
+  }
+
+</style>
+<!-- FIN DES STYLES ============================================ -->
+
+
+<!-- ============================================================
+     OUVERTURE DU CONTENU
+     ============================================================ -->
+<div class="don-wrapper">
+
+
+  <!-- ==========================================================
+       BANDEAU D'URGENCE ANIMÉ
+       ========================================================== -->
+  <div class="don-urgence-band">
+    <span>💚 Votre don change des vies</span>
+    <span>🌳 Soutenez l'ONG AV/AJAS</span>
+    <span>🤝 Ensemble, agissons pour les droits humains</span>
+    <span>🌱 Bénin — Porto-Novo</span>
+  </div>
+
+
+
+
+
+
+
+  <!-- ==========================================================
+       SECTION 2 — COORDONNÉES BANCAIRES (Virement)
+       ========================================================== -->
+  <section class="don-bank-section" id="virement-bancaire" aria-label="Virement bancaire">
+
+    <div class="don-section-header don-hidden don-from-bottom">
+      <span class="don-tag">🏦 Virement Bancaire</span>
+      <h2>Faire un don par <em>virement</em></h2>
+      <p>Pour les dons par virement bancaire, utilisez les coordonnées officielles de l'ONG AV/AJAS ci-dessous.</p>
+    </div>
+
+    <div class="don-bank-grid">
+
+      <!-- Carte Banque 1 : Compte principal -->
+      <div class="don-bank-card don-hidden don-from-left">
+        <span class="bank-icon">🏦</span>
+        <h4>Compte Bancaire Principal — BOA Bénin</h4>
+        <div class="don-bank-info-row">
+          <div class="don-bank-info-item">
+            <span class="info-key">Banque :</span>
+            <span class="info-val">Bank Of Africa (BOA) Bénin</span>
+          </div>
+          <div class="don-bank-info-item">
+            <span class="info-key">Titulaire :</span>
+            <span class="info-val">ONG ARBRE DE VIE / AJAS</span>
+          </div>
+          <div class="don-bank-info-item">
+            <span class="info-key">Agence :</span>
+            <span class="info-val">Porto-Novo, Bénin</span>
+          </div>
+          <div class="don-bank-info-item">
+            <span class="info-key">N° Compte :</span>
+            <span class="info-val" id="bank-account-1">À renseigner par l'ONG</span>
+          </div>
+          <div class="don-bank-info-item">
+            <span class="info-key">RIB / IBAN :</span>
+            <span class="info-val" id="bank-rib-1">À renseigner par l'ONG</span>
+          </div>
+          <div class="don-bank-info-item">
+            <span class="info-key">Code Swift :</span>
+            <span class="info-val">AFRIBJBJ</span>
+          </div>
+          <div class="don-bank-info-item">
+            <span class="info-key">Motif :</span>
+            <span class="info-val">DON — ONG AV/AJAS — Droits Humains</span>
+          </div>
+        </div>
+        <button class="don-copy-btn" onclick="copierInfo('BOA Bénin — ONG AV/AJAS — Porto-Novo', this)">
+          📋 Copier les coordonnées
+        </button>
+      </div>
+
+
+
+
+
+    </div>
+
+  </section>
+  <!-- FIN SECTION 2 — VIREMENT ================================ -->
+
+
+  <!-- ==========================================================
+       SECTION 3 — DÉPÔT DIRECT MOBILE MONEY (numéros)
+       ========================================================== -->
+  <section class="don-mobile-section" id="depot-mobile" aria-label="Dépôt Mobile Money">
+
+    <div class="don-section-header don-hidden don-from-bottom">
+      <span class="don-tag" style="background:rgba(255,255,255,0.2);">📱 Dépôt Direct</span>
+      <h2 style="color:#fff;">Dépôt par <em style="color:var(--don-or);">Mobile Money</em></h2>
+      <p style="color:rgba(255,255,255,0.82);">
+        Envoyez directement sur nos numéros officiels. Appuyez sur une carte pour copier le numéro.
+      </p>
+    </div>
+
+    <div class="don-phone-cards">
+
+      <!-- Celtiis Cash -->
+      <div class="don-phone-card don-hidden don-from-bottom" onclick="copierNumero('+22901 58 14 15 90', this)" style="animation-delay:0.1s">
+        <span class="phone-emoji">🟡</span>
+        <div class="phone-operator">Celtiis Cash</div>
+        <div class="phone-number">+229 0158141590</div>
+        <div class="phone-name">ONG AV/AJAS</div>
+        <div class="phone-copy-hint">👆 Appuyer pour copier</div>
+      </div>
+
+      <!-- Flooz Moov -->
+      <div class="don-phone-card don-hidden don-from-bottom" onclick="copierNumero('+22966473899', this)" style="animation-delay:0.2s">
+        <span class="phone-emoji">🔵</span>
+        <div class="phone-operator">Flooz — Moov Africa</div>
+        <div class="phone-number">+229 66 47 38 99</div>
+        <div class="phone-name">ONG AV/AJAS</div>
+        <div class="phone-copy-hint">👆 Appuyer pour copier</div>
+      </div>
+
+      <!-- WhatsApp pour confirmation -->
+      <div class="don-phone-card don-hidden don-from-bottom"
+           onclick="window.open('https://api.whatsapp.com/send/?phone=22966473899&text=Bonjour%2C%20je%20viens%20d%27effectuer%20un%20d%C3%A9p%C3%B4t%20pour%20soutenir%20l%27ONG%20AV/AJAS.&type=phone_number&app_absent=0', '_blank')"
+           style="animation-delay:0.3s; border-color:rgba(37,211,102,0.4);">
+        <span class="phone-emoji">💬</span>
+        <div class="phone-operator">WhatsApp</div>
+        <div class="phone-number">+229 66 47 38 99</div>
+        <div class="phone-name">Confirmer votre dépôt</div>
+        <div class="phone-copy-hint">👆 Ouvrir WhatsApp</div>
+      </div>
+
+    </div>
+
+    <!-- Instructions -->
+    <div class="don-hidden don-from-bottom" style="max-width:680px; margin:40px auto 0; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.2); border-radius:14px; padding:24px 28px; color:#fff;">
+      <h4 style="font-family:'Playfair Display',serif; margin-bottom:14px; font-size:1.05rem;">📋 Comment effectuer votre dépôt ?</h4>
+      <ol style="padding-left:18px; font-size:0.9rem; line-height:2; opacity:0.9;">
+        <li>Ouvrez votre application Mobile Money (Flooz ou Celtiis Cash)</li>
+        <li>Choisissez <strong>« Envoyer de l'argent »</strong></li>
+        <li>Saisissez le numéro de l'ONG AV/AJAS indiqué ci-dessus</li>
+        <li>Entrez le montant de votre choix</li>
+        <li>Indiquez en motif : <strong>« Don ONG AV/AJAS »</strong></li>
+        <li>Confirmez par votre code secret</li>
+        <li>Envoyez-nous votre reçu par WhatsApp ou email pour confirmation ✅</li>
+      </ol>
+    </div>
+
+  </section>
+  <!-- FIN SECTION 3 — MOBILE MONEY ============================ -->
+
+
+  <!-- ==========================================================
+       SECTION 4 — POURQUOI DONNER À L'ONG AV/AJAS
+       ========================================================== -->
+  <section class="don-why-section" id="pourquoi-donner" aria-label="Pourquoi donner">
+
+    <div class="don-section-header don-hidden don-from-bottom">
+      <span class="don-tag">💡 Pourquoi nous soutenir</span>
+      <h2>Votre don, <em>notre force</em></h2>
+      <p>L'ONG AV/AJAS est jeune et déterminée. Votre soutien dès aujourd'hui construit les fondations d'un avenir plus juste.</p>
+    </div>
+
+    <div class="don-why-grid">
+
+      <div class="don-why-card don-hidden don-from-bottom">
+        <span class="why-icon">⚖️</span>
+        <h3>Défense des Droits Humains</h3>
+        <p>Votre contribution financera l'accès à l'information juridique, la sensibilisation et l'accompagnement des personnes dont les droits sont bafoués.</p>
+      </div>
+
+      <div class="don-why-card don-hidden don-from-bottom" style="transition-delay:0.1s">
+        <span class="why-icon">🌱</span>
+        <h3>Développement Communautaire</h3>
+        <p>Nous investirons dans des projets agricoles, d'élevage et de protection de l'environnement pour autonomiser les communautés locales.</p>
+      </div>
+
+      <div class="don-why-card don-hidden don-from-bottom" style="transition-delay:0.2s">
+        <span class="why-icon">📚</span>
+        <h3>Éducation & Sensibilisation</h3>
+        <p>Organiser des formations, ateliers et campagnes de sensibilisation pour que chaque citoyen connaisse et défende ses droits fondamentaux.</p>
+      </div>
+
+      <div class="don-why-card don-hidden don-from-bottom" style="transition-delay:0.3s">
+        <span class="why-icon">🤝</span>
+        <h3>Justice & Action Sociale</h3>
+        <p>Soutenir les victimes d'injustices, faciliter l'accès à la justice et œuvrer pour une société équitable au Bénin et dans la sous-région.</p>
+      </div>
+
+      <div class="don-why-card don-hidden don-from-bottom" style="transition-delay:0.4s">
+        <span class="why-icon">🌍</span>
+        <h3>Environnement & Écologie</h3>
+        <p>Agir pour la préservation de l'environnement, la lutte contre le changement climatique et la promotion d'un développement durable au Bénin.</p>
+      </div>
+
+      <div class="don-why-card don-hidden don-from-bottom" style="transition-delay:0.5s">
+        <span class="why-icon">🌳</span>
+        <h3>Construire dès Maintenant</h3>
+        <p>Nous sommes jeunes et sans historique — c'est votre don qui écrira la première page de notre impact. Soyez parmi les premiers bâtisseurs.</p>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- FIN SECTION 4 — POURQUOI DONNER ========================= -->
+
+
+  <!-- ==========================================================
+       SECTION 5 — CITATION (image de fond parallax)
+       ========================================================== -->
+  <section class="don-quote-section" aria-label="Citation d'engagement">
+    <div class="don-quote-content don-hidden don-from-bottom">
+      <span class="big-quote">"</span>
+      <blockquote>
+        Défendre la dignité humaine n'est pas un idéal lointain — c'est un engagement de chaque instant
+        qui commence au cœur même de nos communautés. Ensemble, transformons notre indignation en action
+        et nos défis communs en victoires durables.
+      </blockquote>
+      <cite>— Caleb Dodji TOSSENOU, Président · ONG AV/AJAS · Juriste, CTJ Mairie d'Avrankou</cite>
+    </div>
+  </section>
+  <!-- FIN SECTION 5 =========================================== -->
+
+
+  <!-- ==========================================================
+       SECTION 6 — GALERIE PHOTOS (espoir & communauté)
+       ========================================================== -->
+  <section class="don-photos-section" id="galerie-don" aria-label="Galerie d'espoir">
+
+    <div class="don-section-header don-hidden don-from-bottom">
+      <span class="don-tag">📷 En Images</span>
+      <h2>L'avenir que nous <em>construisons</em></h2>
+      <p>Des images qui illustrent ce vers quoi nous nous engageons — des communautés dignes, des droits respectés.</p>
+    </div>
+
+    <div class="don-photo-grid">
+
+      <div class="don-photo-item featured don-hidden don-from-left">
+        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=900&auto=format&fit=crop&q=80"
+             alt="Communauté et solidarité" loading="lazy" />
+        <div class="photo-overlay">Solidarité communautaire au Bénin</div>
+      </div>
+
+      <div class="don-photo-item don-hidden don-from-right" style="transition-delay:0.1s">
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=600&auto=format&fit=crop&q=80"
+             alt="Justice et droit" loading="lazy" />
+        <div class="photo-overlay">Accès à la justice pour tous</div>
+      </div>
+
+      <div class="don-photo-item don-hidden don-from-right" style="transition-delay:0.15s">
+        <img src="https://images.unsplash.com/photo-1591474200742-8e512e6f98f8?w=600&auto=format&fit=crop&q=80"
+             alt="Agriculture Bénin" loading="lazy" />
+        <div class="photo-overlay">Agriculture et autonomisation</div>
+      </div>
+
+      <div class="don-photo-item don-hidden don-from-left" style="transition-delay:0.2s">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&auto=format&fit=crop&q=80"
+             alt="Formation et éducation" loading="lazy" />
+        <div class="photo-overlay">Formations aux droits humains</div>
+      </div>
+
+      <div class="don-photo-item don-hidden don-from-bottom" style="transition-delay:0.25s">
+        <img src="https://images.unsplash.com/photo-1542601906897-f5697f7e1b28?w=600&auto=format&fit=crop&q=80"
+             alt="Environnement et nature" loading="lazy" />
+        <div class="photo-overlay">Protection de l'environnement</div>
+      </div>
+
+      <div class="don-photo-item don-hidden don-from-bottom" style="transition-delay:0.3s">
+        <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=600&auto=format&fit=crop&q=80"
+             alt="Droits et dignité" loading="lazy" />
+        <div class="photo-overlay">Dignité et droits fondamentaux</div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- FIN SECTION 6 — PHOTOS ================================== -->
+
+
+  <!-- ==========================================================
+       SECTION 7 — TRANSPARENCE & UTILISATION DES DONS
+       ========================================================== -->
+  <section class="don-transparency-section" id="transparence" aria-label="Transparence">
+
+    <div class="don-transparency-inner">
+
+      <div class="don-transparency-text don-hidden don-from-left">
+        <div style="margin-bottom:12px;">
+          <span class="don-tag" style="display:inline-block; background:linear-gradient(135deg,#1a7a45,#27ae60); color:#fff; font-size:0.72rem; font-weight:900; letter-spacing:0.12em; text-transform:uppercase; padding:5px 18px; border-radius:50px; margin-bottom:14px;">📊 Transparence</span>
+        </div>
+        <h2>Comment seront <em>utilisés</em> vos dons ?</h2>
+        <p>
+          En tant qu'ONG naissante, nous nous engageons à une transparence totale sur l'utilisation de chaque contribution.
+          Voici la répartition prévue de nos ressources :
+        </p>
+        <p>
+          Chaque franc reçu servira directement à bâtir notre capacité d'action pour les droits humains,
+          le développement des communautés et la protection de l'environnement au Bénin.
+        </p>
+        <p style="font-size:0.85rem; color:#888; font-style:italic;">
+          Un rapport annuel d'utilisation des fonds sera publié sur ce site dès notre première année d'opérations.
+        </p>
+      </div>
+
+      <div class="don-hidden don-from-right">
+        <div class="don-usage-bars">
+
+          <div class="don-usage-bar-item">
+            <div class="don-usage-bar-label">
+              <span>⚖️ Actions juridiques & plaidoyer</span>
+              <span>40%</span>
+            </div>
+            <div class="don-usage-bar-track">
+              <div class="don-usage-bar-fill" data-width="40"></div>
+            </div>
+          </div>
+
+          <div class="don-usage-bar-item">
+            <div class="don-usage-bar-label">
+              <span>📚 Formation & sensibilisation</span>
+              <span>25%</span>
+            </div>
+            <div class="don-usage-bar-track">
+              <div class="don-usage-bar-fill orange" data-width="25"></div>
+            </div>
+          </div>
+
+          <div class="don-usage-bar-item">
+            <div class="don-usage-bar-label">
+              <span>🌱 Projets communautaires & environnement</span>
+              <span>20%</span>
+            </div>
+            <div class="don-usage-bar-track">
+              <div class="don-usage-bar-fill gold" data-width="20"></div>
+            </div>
+          </div>
+
+          <div class="don-usage-bar-item">
+            <div class="don-usage-bar-label">
+              <span>🏢 Fonctionnement & administration</span>
+              <span>10%</span>
+            </div>
+            <div class="don-usage-bar-track">
+              <div class="don-usage-bar-fill" data-width="10" style="background:linear-gradient(90deg,#555,#888);"></div>
+            </div>
+          </div>
+
+          <div class="don-usage-bar-item">
+            <div class="don-usage-bar-label">
+              <span>📡 Communication & visibilité</span>
+              <span>5%</span>
+            </div>
+            <div class="don-usage-bar-track">
+              <div class="don-usage-bar-fill" data-width="5" style="background:linear-gradient(90deg,#1abc9c,#16a085);"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- FIN SECTION 7 — TRANSPARENCE ============================ -->
+
+
+  <!-- ==========================================================
+       SECTION 8 — NOS VALEURS & ENGAGEMENTS
+       ========================================================== -->
+  <section class="don-values-section" id="valeurs" aria-label="Nos valeurs">
+
+    <div class="don-section-header don-hidden don-from-bottom">
+      <span class="don-tag">🌟 Nos Engagements</span>
+      <h2>Ce en quoi nous <em>croyons</em></h2>
+      <p>L'ONG AV/AJAS est fondée sur des valeurs inébranlables. Votre don soutient ces principes.</p>
+    </div>
+
+    <div class="don-values-list">
+
+      <div class="don-value-item don-hidden don-from-left">
+        <span class="val-icon">⚖️</span>
+        <div>
+          <h4>Justice pour tous</h4>
+          <p>Défendre le droit de chaque personne à un traitement équitable, sans discrimination ni exclusion.</p>
+        </div>
+      </div>
+
+      <div class="don-value-item don-hidden don-from-right" style="transition-delay:0.05s">
+        <span class="val-icon">🔍</span>
+        <div>
+          <h4>Transparence absolue</h4>
+          <p>Rendre compte de chaque action, de chaque franc reçu à nos donateurs et à la société civile.</p>
+        </div>
+      </div>
+
+      <div class="don-value-item don-hidden don-from-left" style="transition-delay:0.1s">
+        <span class="val-icon">🤲</span>
+        <div>
+          <h4>Solidarité active</h4>
+          <p>Agir concrètement aux côtés des plus vulnérables, au-delà des discours et déclarations.</p>
+        </div>
+      </div>
+
+      <div class="don-value-item don-hidden don-from-right" style="transition-delay:0.15s">
+        <span class="val-icon">🌿</span>
+        <div>
+          <h4>Responsabilité environnementale</h4>
+          <p>Intégrer la protection de l'écosystème dans toutes nos actions communautaires et plaidoyers.</p>
+        </div>
+      </div>
+
+      <div class="don-value-item don-hidden don-from-left" style="transition-delay:0.2s">
+        <span class="val-icon">💪</span>
+        <div>
+          <h4>Autonomisation</h4>
+          <p>Outiller les communautés pour qu'elles deviennent actrices de leur propre développement.</p>
+        </div>
+      </div>
+
+      <div class="don-value-item don-hidden don-from-right" style="transition-delay:0.25s">
+        <span class="val-icon">🏛️</span>
+        <div>
+          <h4>État de droit</h4>
+          <p>Promouvoir le respect des lois, des institutions et des droits fondamentaux au Bénin.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- FIN SECTION 8 — VALEURS ================================= -->
+
+
+  <!-- ==========================================================
+       SECTION 9 — FAQ DON
+       ========================================================== -->
+  <section class="don-faq-section" id="faq-don" aria-label="Questions fréquentes">
+
+    <div class="don-section-header don-hidden don-from-bottom">
+      <span class="don-tag">❓ FAQ</span>
+      <h2>Vos <em>questions</em>, nos réponses</h2>
+      <p>Tout ce que vous devez savoir avant de faire votre don.</p>
+    </div>
+
+    <div class="don-faq-list">
+
+      <div class="don-faq-item don-hidden don-from-bottom">
+        <div class="don-faq-q" onclick="toggleFaq(this)">
+          <span>Mon don est-il sécurisé ?</span>
+          <span class="don-faq-arrow">▼</span>
+        </div>
+        <div class="don-faq-a">
+          Oui. Toutes nos transactions Mobile Money transitent via les plateformes officielles des opérateurs (Moov Africa, Celtiis, MTN). Les paiements par carte bancaire utilisent un protocole SSL 256-bit et le système 3D Secure. Vos informations financières ne sont jamais stockées sur nos serveurs.
+        </div>
+      </div>
+
+      <div class="don-faq-item don-hidden don-from-bottom" style="transition-delay:0.05s">
+        <div class="don-faq-q" onclick="toggleFaq(this)">
+          <span>Vais-je recevoir un reçu de don ?</span>
+          <span class="don-faq-arrow">▼</span>
+        </div>
+        <div class="don-faq-a">
+          Oui. Après réception de votre don, nous vous adressons un reçu officiel par email sous 48 heures ouvrables. Pour les virements bancaires et dépôts mobile money, envoyez votre preuve de transaction à avajass2018@gmail.com.
+        </div>
+      </div>
+
+      <div class="don-faq-item don-hidden don-from-bottom" style="transition-delay:0.1s">
+        <div class="don-faq-q" onclick="toggleFaq(this)">
+          <span>Puis-je faire un don depuis l'étranger ?</span>
+          <span class="don-faq-arrow">▼</span>
+        </div>
+        <div class="don-faq-a">
+          Tout à fait. Les membres de la diaspora béninoise et tout donateur international peuvent effectuer un virement bancaire international via les coordonnées UBA Bénin indiquées ci-dessus. Le motif doit mentionner « DON ONG AV/AJAS ». Pour tout renseignement complémentaire : avajass2018@gmail.com.
+        </div>
+      </div>
+
+      <div class="don-faq-item don-hidden don-from-bottom" style="transition-delay:0.15s">
+        <div class="don-faq-q" onclick="toggleFaq(this)">
+          <span>Comment mes fonds seront-ils utilisés ?</span>
+          <span class="don-faq-arrow">▼</span>
+        </div>
+        <div class="don-faq-a">
+          La répartition est indiquée dans notre section Transparence ci-dessus : 40% aux actions juridiques et plaidoyer, 25% à la formation, 20% aux projets communautaires et environnementaux, 10% au fonctionnement, 5% à la communication. Un rapport annuel sera publié.
+        </div>
+      </div>
+
+      <div class="don-faq-item don-hidden don-from-bottom" style="transition-delay:0.2s">
+        <div class="don-faq-q" onclick="toggleFaq(this)">
+          <span>Puis-je annuler ou modifier mon don ?</span>
+          <span class="don-faq-arrow">▼</span>
+        </div>
+        <div class="don-faq-a">
+          Pour toute demande concernant un don déjà effectué, contactez-nous dans les 24h à avajass2018@gmail.com ou par téléphone au +229 66 47 38 99. Nous ferons de notre mieux pour traiter votre demande rapidement.
+        </div>
+      </div>
+
+      <div class="don-faq-item don-hidden don-from-bottom" style="transition-delay:0.25s">
+        <div class="don-faq-q" onclick="toggleFaq(this)">
+          <span>L'ONG AV/AJAS est-elle légalement enregistrée ?</span>
+          <span class="don-faq-arrow">▼</span>
+        </div>
+        <div class="don-faq-a">
+          Oui. L'Organisation Non Gouvernementale Arbre de Vie / Association Justice et Action Sociale (ONG AV/AJAS) est une ONG légalement enregistrée au Bénin, opérant à Porto-Novo dans le département de l'Ouémé. Son siège social est au Quartier Gbinkouè, 4ème arrondissement.
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- FIN SECTION 9 — FAQ ===================================== -->
+
+
+  <!-- ==========================================================
+       SECTION 10 — REMERCIEMENT & APPEL FINAL
+       ========================================================== -->
+  <section class="don-thanks-section" id="merci" aria-label="Remerciements">
+    <div class="don-thanks-inner don-hidden don-from-bottom">
+      <span class="thanks-emoji">🌳</span>
+      <h2>Merci d'être sous l'Arbre de Vie</h2>
+      <p>
+        Votre générosité est le premier acte fondateur de notre histoire.
+        Chaque don, petit ou grand, est une graine plantée pour les droits humains,
+        la dignité et le développement de nos communautés au Bénin.
+        <br><br>
+        <strong>Ensemble, transformons notre indignation en action.</strong>
+      </p>
+      <div class="don-thanks-cta">
+        <a href="contact.html" class="btn-white">💬 Nous contacter</a>
+        <a href="partenaire.html" class="btn-outline">🤝 Devenir Partenaire</a>
+        <a href="adhesion.html"  class="btn-outline">🌿 Rejoindre l'ONG</a>
+      </div>
+    </div>
+  </section>
+  <!-- FIN SECTION 10 — REMERCIEMENT ========================== -->
+
+
+  <!-- OVERLAY DE CONFIRMATION DE DON -->
+  <div class="don-confirm-overlay" id="donConfirmOverlay">
+    <div class="don-confirm-box">
+      <span class="confirm-icon">💚</span>
+      <h3>Demande envoyée !</h3>
+      <p id="confirmMessage">
+        Merci pour votre intention de don. Vous allez recevoir une notification sur votre téléphone pour finaliser la transaction.
+      </p>
+      <button class="don-confirm-close" onclick="fermerConfirm()">Fermer</button>
+    </div>
+  </div>
+
+</div><!-- fin don-wrapper -->
+<!-- ============================================================
+     FIN DU CONTENU MAIN
+     ============================================================ -->
+
+
+<!-- ============================================================
+     SCRIPTS INTÉGRÉS — EXCLUSIFS À LA PAGE DON
+     ============================================================ -->
+<script>
+
+/* -------------------------------------------------------
+   1. ANIMATIONS AU SCROLL (Intersection Observer)
+   ------------------------------------------------------- */
+(function () {
+  const elementsAAnimer = document.querySelectorAll('.don-hidden');
+
+  if (!elementsAAnimer.length) return;
+
+  const obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('don-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+
+  elementsAAnimer.forEach(function (el) { obs.observe(el); });
+})();
+
+
+/* -------------------------------------------------------
+   2. ANIMATIONS DES BARRES DE PROGRESSION
+   ------------------------------------------------------- */
+(function () {
+  const bars = document.querySelectorAll('.don-usage-bar-fill');
+
+  const obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        const targetWidth = entry.target.getAttribute('data-width');
+        entry.target.style.width = targetWidth + '%';
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  bars.forEach(function (bar) { obs.observe(bar); });
+})();
+
+
+/* -------------------------------------------------------
+   3. GESTION DES ONGLETS DE PAIEMENT
+   ------------------------------------------------------- */
+document.querySelectorAll('.don-tab').forEach(function (tab) {
+  tab.addEventListener('click', function () {
+    // Désactiver tous les onglets
+    document.querySelectorAll('.don-tab').forEach(function (t) {
+      t.classList.remove('active');
+      t.setAttribute('aria-selected', 'false');
+    });
+    document.querySelectorAll('.don-tab-content').forEach(function (c) {
+      c.classList.remove('active');
+    });
+
+    // Activer l'onglet cliqué
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+
+    const targetId = 'tab-' + tab.getAttribute('data-tab');
+    const targetContent = document.getElementById(targetId);
+    if (targetContent) targetContent.classList.add('active');
+  });
+});
+
+
+/* -------------------------------------------------------
+   4. FORMULAIRE DE PAIEMENT — SIMULATION D'ENVOI
+   ------------------------------------------------------- */
+function donPayer(methode, champTelId, champNomId) {
+  const champTel = document.getElementById(champTelId);
+  const champNom = document.getElementById(champNomId);
+
+  // Validation basique
+  if (!champNom || !champNom.value.trim()) {
+    champNom && champNom.focus();
+    champNom && (champNom.style.borderColor = '#e74c3c');
+    setTimeout(function () { champNom && (champNom.style.borderColor = ''); }, 2500);
+    return;
+  }
+  if (!champTel || !champTel.value.trim()) {
+    champTel && champTel.focus();
+    champTel && (champTel.style.borderColor = '#e74c3c');
+    setTimeout(function () { champTel && (champTel.style.borderColor = ''); }, 2500);
+    return;
+  }
+
+  // Afficher la confirmation
+  const msg = document.getElementById('confirmMessage');
+  if (msg) {
+    if (methode === 'Carte Bancaire') {
+      msg.textContent = 'Merci ' + champNom.value + ' ! Votre demande de don par ' + methode + ' a été soumise. Vous recevrez une confirmation par email.';
+    } else {
+      msg.textContent = 'Merci ' + champNom.value + ' ! Votre demande via ' + methode + ' a été enregistrée. Vous allez recevoir une notification sur le numéro ' + champTel.value + ' pour finaliser la transaction.';
+    }
+  }
+
+  document.getElementById('donConfirmOverlay').classList.add('show');
+}
+
+function fermerConfirm() {
+  document.getElementById('donConfirmOverlay').classList.remove('show');
+}
+
+// Fermer en cliquant sur l'overlay
+document.getElementById('donConfirmOverlay').addEventListener('click', function (e) {
+  if (e.target === this) fermerConfirm();
+});
+
+
+/* -------------------------------------------------------
+   5. COPIER LES INFORMATIONS BANCAIRES
+   ------------------------------------------------------- */
+function copierInfo(texte, bouton) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(texte).then(function () {
+      bouton.textContent = '✅ Copié !';
+      bouton.classList.add('copied');
+      setTimeout(function () {
+        bouton.textContent = '📋 Copier les coordonnées';
+        bouton.classList.remove('copied');
+      }, 2500);
+    }).catch(function () {
+      bouton.textContent = '⚠️ Copie manuelle';
+    });
+  } else {
+    bouton.textContent = '✅ Sélectionnez le texte ci-dessus';
+  }
+}
+
+
+/* -------------------------------------------------------
+   6. COPIER UN NUMÉRO DE TÉLÉPHONE (cartes mobile)
+   ------------------------------------------------------- */
+function copierNumero(numero, carte) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(numero).then(function () {
+      const hint = carte.querySelector('.phone-copy-hint');
+      if (hint) {
+        const oldText = hint.textContent;
+        hint.textContent = '✅ Numéro copié !';
+        setTimeout(function () { hint.textContent = oldText; }, 2500);
+      }
+      carte.style.background = 'rgba(255,255,255,0.30)';
+      setTimeout(function () { carte.style.background = ''; }, 2500);
+    });
+  }
+}
+
+
+/* -------------------------------------------------------
+   7. FAQ — ACCORDION
+   ------------------------------------------------------- */
+function toggleFaq(questionEl) {
+  const item = questionEl.closest('.don-faq-item');
+  const estOuvert = item.classList.contains('open');
+
+  // Fermer tous
+  document.querySelectorAll('.don-faq-item.open').forEach(function (el) {
+    el.classList.remove('open');
+  });
+
+  // Ouvrir si était fermé
+  if (!estOuvert) {
+    item.classList.add('open');
+  }
+}
+
+
+/* -------------------------------------------------------
+   8. FORMAT NUMÉRO DE CARTE BANCAIRE (XX/XX)
+   ------------------------------------------------------- */
+function formatCardNumber(input) {
+  let val = input.value.replace(/\D/g, '').substring(0, 16);
+  let formatted = '';
+  for (let i = 0; i < val.length; i++) {
+    if (i > 0 && i % 4 === 0) formatted += '  ';
+    formatted += val[i];
+  }
+  input.value = formatted;
+}
+
+function formatExpiry(input) {
+  let val = input.value.replace(/\D/g, '').substring(0, 4);
+  if (val.length >= 2) val = val.substring(0, 2) + '/' + val.substring(2);
+  input.value = val;
+}
+
+
+/* -------------------------------------------------------
+   9. BANDEAU DÉFILANT — DUPLICATION POUR EFFET INFINI
+   ------------------------------------------------------- */
+(function () {
+  const band = document.querySelector('.don-urgence-band');
+  if (band) {
+    const content = band.innerHTML;
+    band.innerHTML = content + content + content;
+  }
+})();
+
+</script>
+<!-- FIN DES SCRIPTS ========================================== -->
+    </main>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-col">
+                <h3>ONG Arbre de Vie</h3>
+                <p><strong>ORGANISATION NON GOUVERNEMENTALE ARBRE DE VIE/ ASSOCIATION JUSTICE ET ACTION SOCIALE (ONG AV/ AJAS)</strong></p>
+                <p>Agir pour les Droits Humains, Réussir Ensemble</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>📍 Adresse : Siège social: Porto-Novo ; Quartier: Gbinkouè, 4ème arrondissement; Département de l'Ouémé</p>
+                <p>📞 Téléphone : +229 66 47 38 99 / +229 0158141590</p>
+                <p>✉️ Email : avajass2018@gmail.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programmes.html">Nos Programmes</a></li>
+                    <li><a href="actualites.html">Actualités</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Nos Réseaux Sociaux</h3>
+                <div class="footer-social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=100066903292118" target="_blank">
+                        <img src="https://i.postimg.cc/d00qh1kL/Sans-titre-24-mai-2026-a-12-35-02-(3).png" alt="Facebook">
+                    </a>
+                    <a href="https://www.tiktok.com/@avajas5" target="_blank">
+                        <img src="https://i.postimg.cc/qq2rP6S0/Sans-titre-24-mai-2026-a-12-35-02-(4).png" alt="TikTok">
+                    </a>
+                    <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BMoX2PYGiT3OwgxQaG8v6tQ%3D%3D" target="_blank">
+                        <img src="https://i.postimg.cc/dV5FcYWz/Sans-titre-24-mai-2026-a-12-35-02-(1).png" alt="LinkedIn">
+                    </a>
+                    <a href="https://www.youtube.com/@avajas8501" target="_blank">
+                        <img src="https://i.postimg.cc/vZqJSvTm/edited-photo.png" alt="YouTube">
+                    </a>
+                    <a href="https://www.instagram.com/avajass2018/" target="_blank">
+                        <img src="https://i.postimg.cc/bvSBVc4H/Sans-titre-24-mai-2026-a-12-35-02-(2).png" alt="Instagram">
+                    </a>
+                    <a href="https://api.whatsapp.com/send/?phone=22966473899&text&type=phone_number&app_absent=0" target="_blank">
+                        <img src="https://i.postimg.cc/FHdpNbGx/Sans-titre-24-mai-2026-a-12-35-02.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom">
+            <p>©2026 ONG Arbre de Vie / AJAS. Conçu et développé par FCD CONSULTING. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

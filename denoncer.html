@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Arbre de Vie - Dénoncer une Atteinte</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .hero-bg-denoncer {
+            background-image: url('https://images.unsplash.com/photo-1589578527966-fdac0f44c8b6?w=1920&q=80');
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-logo">
+            <img src="https://i.postimg.cc/50qckcX4/Sans-titre-3.png" alt="Logo ONG Arbre de Vie">
+        </div>
+        <nav class="header-nav">
+            <a href="index.html">ACCUEIL</a>
+            <a href="programmes.html">NOS PROGRAMMES</a>
+            <a href="actualites.html">NOS ACTUALITES</a>
+            <a href="blog.html">BLOG</a>
+            <a href="adhesion.html">ADHESION</a>
+            <a href="galerie.html">GALERIE</a>
+            <a href="contact.html">CONTACTE</a>
+        </nav>
+        <a href="denoncer.html" class="header-cta">Dénoncer une Atteinte à vos Droits</a>
+    </header>
+
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Rechercher sur le site...">
+        <button id="searchButton">🔍 Rechercher</button>
+    </div>
+
+    <div class="cta-buttons-fixed">
+        <a href="partenaire.html" class="cta-btn">🤝 Devenez Partenaire</a>
+        <a href="don.html" class="cta-btn donate">❤️ Faire un Don</a>
+    </div>
+
+    <section class="hero hero-bg-denoncer">
+        <div class="hero-overlay" style="background: rgba(0, 80, 0, 0.6);"></div>
+        <div class="hero-content">
+            <div class="hero-badge">⚠️ CONTACTE</div>
+            <h1 class="hero-title">
+                On vous <span>attend</span>
+            </h1>
+            <p class="hero-subtitle">Une place vous attend sous l'Arbre de Vie.</p>
+            <div class="breadcrumb">Accueil > Dénoncer une Atteinte</div>
+        </div>
+    </section>
+
+    <!-- ===== MAIN CONTENT DE LA PAGE DÉNONCIATION ===== -->
+<main class="main-content">
+
+    <!-- ===== SECTION 1 : POURQUOI DÉNONCER ? ===== -->
+    <section class="pourquoi-denoncer-section" style="padding: 60px 20px; background-color: #ffffff;">
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            
+            <div class="section-header slide-up" style="text-align: center; margin-bottom: 50px;">
+                <span style="display: inline-block; background-color: #ffebee; color: #c62828; padding: 8px 20px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 15px;">⚠️ POURQUOI DÉNONCER</span>
+                <h2 style="font-size: 36px; color: #1b5e20; font-family: 'Georgia', serif; margin-bottom: 10px;">Votre voix <span style="font-family: 'Segoe UI', sans-serif; font-weight: 800; color: #c62828;">compte</span></h2>
+                <p style="font-size: 18px; color: #666; max-width: 700px; margin: 0 auto;">Dénoncer une atteinte à vos droits est un acte courageux qui protège non seulement votre dignité, mais aussi celle de toute la communauté.</p>
+            </div>
+
+            <!-- Cartes animées -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 40px;">
+                
+                <!-- Carte 1 -->
+                <div class="denoncer-card slide-left" style="background: #ffffff; border-radius: 15px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); transition: all 0.4s ease; cursor: pointer; border-top: 4px solid #c62828; position: relative; overflow: hidden;">
+                    <div style="font-size: 45px; margin-bottom: 15px;">🛡️</div>
+                    <h3 style="font-size: 20px; color: #1b5e20; margin-bottom: 12px;">Protégez votre dignité</h3>
+                    <p style="color: #555; line-height: 1.7; font-size: 15px;">Chaque abus non dénoncé est une porte ouverte à d'autres violations. En brisant le silence, vous affirmez votre valeur et celle de chaque être humain.</p>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background: #c62828; transition: width 0.4s ease; border-radius: 0 3px 0 0;"></div>
+                </div>
+
+                <!-- Carte 2 -->
+                <div class="denoncer-card slide-up" style="background: #ffffff; border-radius: 15px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); transition: all 0.4s ease; cursor: pointer; border-top: 4px solid #f39c12; position: relative; overflow: hidden;">
+                    <div style="font-size: 45px; margin-bottom: 15px;">⚖️</div>
+                    <h3 style="font-size: 20px; color: #1b5e20; margin-bottom: 12px;">Accédez à la justice</h3>
+                    <p style="color: #555; line-height: 1.7; font-size: 15px;">La dénonciation est la première étape vers une procédure judiciaire équitable. Nous vous accompagnons dans toutes les démarches légales.</p>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background: #f39c12; transition: width 0.4s ease; border-radius: 0 3px 0 0;"></div>
+                </div>
+
+                <!-- Carte 3 -->
+                <div class="denoncer-card slide-right" style="background: #ffffff; border-radius: 15px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); transition: all 0.4s ease; cursor: pointer; border-top: 4px solid #00bcd4; position: relative; overflow: hidden;">
+                    <div style="font-size: 45px; margin-bottom: 15px;">🤝</div>
+                    <h3 style="font-size: 20px; color: #1b5e20; margin-bottom: 12px;">Protégez votre communauté</h3>
+                    <p style="color: #555; line-height: 1.7; font-size: 15px;">Votre signalement peut empêcher que d'autres personnes subissent les mêmes abus. Ensemble, nous bâtissons une société plus juste.</p>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background: #00bcd4; transition: width 0.4s ease; border-radius: 0 3px 0 0;"></div>
+                </div>
+
+                <!-- Carte 4 -->
+                <div class="denoncer-card slide-left" style="background: #ffffff; border-radius: 15px; padding: 30px; box-shadow: 0 5px 20px rgba(0,0,0,0.08); transition: all 0.4s ease; cursor: pointer; border-top: 4px solid #4caf50; position: relative; overflow: hidden;">
+                    <div style="font-size: 45px; margin-bottom: 15px;">🚑</div>
+                    <h3 style="font-size: 20px; color: #1b5e20; margin-bottom: 12px;">Victime d'accident ?</h3>
+                    <p style="color: #555; line-height: 1.7; font-size: 15px;">Si vous êtes victime d'un accident de route ou autre sinistre, signalez votre cas rapidement pour une prise en charge urgente et une indemnisation.</p>
+                    <div style="position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background: #4caf50; transition: width 0.4s ease; border-radius: 0 3px 0 0;"></div>
+                </div>
+            </div>
+
+            <style>
+                .denoncer-card:hover {
+                    transform: translateY(-10px);
+                    box-shadow: 0 15px 40px rgba(0,0,0,0.15) !important;
+                }
+                .denoncer-card:hover > div:last-child {
+                    width: 100%;
+                }
+            </style>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 2 : URGENCE VICTIMES D'ACCIDENT ===== -->
+    <section class="urgence-section" style="padding: 50px 20px; background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);">
+        <div class="container" style="max-width: 1000px; margin: 0 auto; text-align: center;">
+            <div class="slide-up" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <div style="font-size: 60px; margin-bottom: 15px;">🚨</div>
+                <h3 style="font-size: 28px; color: #c62828; margin-bottom: 15px;">Vous êtes victime d'un accident ?</h3>
+                <p style="font-size: 17px; color: #555; line-height: 1.8; max-width: 700px; margin: 0 auto 20px;">
+                    Les victimes d'accidents de route, de sinistres ou de tout autre dommage peuvent <strong>signaler leur cas en urgence</strong> pour bénéficier d'une prise en charge rapide et d'un accompagnement dans les procédures d'indemnisation. Notre équipe se tient prête à vous assister.
+                </p>
+                <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 20px;">
+                    <div style="background: #e8f5e9; padding: 15px 20px; border-radius: 10px; flex: 1; min-width: 150px;">
+                        <span style="font-size: 30px;">🏥</span>
+                        <p style="font-weight: bold; color: #1b5e20; margin-top: 5px;">Prise en charge médicale</p>
+                    </div>
+                    <div style="background: #fff3e0; padding: 15px 20px; border-radius: 10px; flex: 1; min-width: 150px;">
+                        <span style="font-size: 30px;">💰</span>
+                        <p style="font-weight: bold; color: #e65100; margin-top: 5px;">Aide à l'indemnisation</p>
+                    </div>
+                    <div style="background: #e3f2fd; padding: 15px 20px; border-radius: 10px; flex: 1; min-width: 150px;">
+                        <span style="font-size: 30px;">⚖️</span>
+                        <p style="font-weight: bold; color: #1565c0; margin-top: 5px;">Accompagnement juridique</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 3 : NOS CONTACTS ===== -->
+    <section class="contacts-denoncer-section" style="padding: 60px 20px; background-color: #ffffff;">
+        <div class="container" style="max-width: 1000px; margin: 0 auto;">
+            
+            <div class="section-header slide-up" style="text-align: center; margin-bottom: 40px;">
+                <span style="display: inline-block; background-color: #e8f5e9; color: #2e7d32; padding: 8px 20px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 15px;">📞 CONTACTEZ-NOUS</span>
+                <h2 style="font-size: 36px; color: #1b5e20; font-family: 'Georgia', serif; margin-bottom: 10px;">Nos canaux de <span style="font-family: 'Segoe UI', sans-serif; font-weight: 800; color: #f39c12;">signalement</span></h2>
+                <p style="font-size: 16px; color: #666;">Utilisez l'un de ces moyens pour dénoncer un abus ou signaler un cas urgent</p>
+            </div>
+
+            <!-- Cadre avec effet de grandissement -->
+            <div class="contact-frame slide-up" style="background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%); border-radius: 25px; padding: 50px 40px; color: #ffffff; position: relative; overflow: hidden; transition: transform 0.4s ease, box-shadow 0.4s ease; cursor: pointer; box-shadow: 0 10px 30px rgba(27,94,32,0.3);">
+                
+                <!-- Cercles décoratifs -->
+                <div style="position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; border-radius: 50%; background: rgba(255,255,255,0.05);"></div>
+                <div style="position: absolute; bottom: -30px; left: -30px; width: 150px; height: 150px; border-radius: 50%; background: rgba(255,255,255,0.05);"></div>
+                
+                <div style="position: relative; z-index: 2;">
+                    <h3 style="font-size: 26px; margin-bottom: 30px; text-align: center; color: #f39c12;">📋 Contacts Directs</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px;">
+                        
+                        <!-- Téléphone -->
+                        <div style="display: flex; align-items: flex-start; gap: 15px; background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; backdrop-filter: blur(10px);">
+                            <span style="font-size: 30px; flex-shrink: 0;">📞</span>
+                            <div>
+                                <strong style="font-size: 16px; display: block; margin-bottom: 5px;">Téléphone</strong>
+                                <p style="font-size: 15px; opacity: 0.9; margin: 0;">+229 66 47 38 99</p>
+                                <p style="font-size: 15px; opacity: 0.9; margin: 5px 0 0;">+229 01 58 14 15 90</p>
+                                <p style="font-size: 15px; opacity: 0.9; margin: 5px 0 0;">+229 01 97 53 52 08</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div style="display: flex; align-items: flex-start; gap: 15px; background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; backdrop-filter: blur(10px);">
+                            <span style="font-size: 30px; flex-shrink: 0;">✉️</span>
+                            <div>
+                                <strong style="font-size: 16px; display: block; margin-bottom: 5px;">Email</strong>
+                                <p style="font-size: 15px; opacity: 0.9; margin: 0;">avajass2018@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp -->
+                        <div style="display: flex; align-items: flex-start; gap: 15px; background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; backdrop-filter: blur(10px);">
+                            <span style="font-size: 30px; flex-shrink: 0;">💬</span>
+                            <div>
+                                <strong style="font-size: 16px; display: block; margin-bottom: 5px;">WhatsApp</strong>
+                                <p style="font-size: 15px; opacity: 0.9; margin: 0;">+229 66 47 38 99</p>
+                                <a href="https://api.whatsapp.com/send/?phone=22966473899&text=Bonjour%20ONG%20Arbre%20de%20Vie,%20je%20souhaite%20signaler%20un%20cas..." target="_blank" style="display: inline-block; margin-top: 8px; background: #25d366; color: #ffffff; padding: 6px 15px; border-radius: 20px; text-decoration: none; font-size: 13px; font-weight: bold;">Envoyer un message</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Adresse -->
+                        <div style="display: flex; align-items: flex-start; gap: 15px; background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; backdrop-filter: blur(10px);">
+                            <span style="font-size: 30px; flex-shrink: 0;">📍</span>
+                            <div>
+                                <strong style="font-size: 16px; display: block; margin-bottom: 5px;">Siège Social</strong>
+                                <p style="font-size: 14px; opacity: 0.9; margin: 0;">Porto-Novo, Quartier Gbinkouè, 4ème arrondissement, Carré 156</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <style>
+                    .contact-frame:hover {
+                        transform: scale(1.02);
+                        box-shadow: 0 20px 50px rgba(27,94,32,0.4);
+                    }
+                </style>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 4 : FORMULAIRE DE DÉNONCIATION ===== -->
+    <section class="formulaire-section" style="padding: 60px 20px; background-color: #f5f5f5;">
+        <div class="container" style="max-width: 900px; margin: 0 auto;">
+            
+            <div class="section-header slide-up" style="text-align: center; margin-bottom: 40px;">
+                <span style="display: inline-block; background-color: #ffebee; color: #c62828; padding: 8px 20px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 15px;">📝 SIGNALEMENT</span>
+                <h2 style="font-size: 36px; color: #1b5e20; font-family: 'Georgia', serif; margin-bottom: 10px;">Formulaire de <span style="font-family: 'Segoe UI', sans-serif; font-weight: 800; color: #c62828;">dénonciation</span></h2>
+                <p style="font-size: 16px; color: #666;">Remplissez ce formulaire pour signaler un abus ou demander une assistance. Les champs marqués * sont obligatoires.</p>
+            </div>
+
+            <!-- Formulaire -->
+            <div class="form-container slide-up" style="background: #ffffff; border-radius: 20px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,0.1);">
+                
+                <!-- Message de succès (caché par défaut) -->
+                <div id="formSuccess" style="display: none; text-align: center; padding: 40px; background: #e8f5e9; border-radius: 15px; margin-bottom: 20px;">
+                    <div style="font-size: 60px;">✅</div>
+                    <h3 style="color: #2e7d32; font-size: 24px; margin: 15px 0;">Signalement envoyé avec succès !</h3>
+                    <p style="color: #555;">Votre signalement a bien été enregistré. Notre équipe vous contactera dans les plus brefs délais.</p>
+                    <button onclick="resetForm()" style="margin-top: 20px; background: #2e7d32; color: #ffffff; border: none; padding: 12px 30px; border-radius: 25px; cursor: pointer; font-weight: bold;">Faire un nouveau signalement</button>
+                </div>
+
+                <!-- Message d'erreur (caché par défaut) -->
+                <div id="formError" style="display: none; text-align: center; padding: 20px; background: #ffebee; border-radius: 10px; margin-bottom: 20px; color: #c62828; border-left: 4px solid #c62828;">
+                    <p id="formErrorMessage"></p>
+                </div>
+
+                <form id="denonciationForm" onsubmit="handleSubmit(event)">
+                    
+                    <!-- Type de signalement -->
+                    <div style="margin-bottom: 25px;">
+                        <label style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 10px; font-size: 16px;">
+                            Type de signalement <span style="color: #c62828;">*</span>
+                        </label>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px;">
+                            <label style="display: flex; align-items: center; gap: 8px; padding: 12px 15px; background: #f9fafb; border-radius: 10px; cursor: pointer; border: 2px solid #e0e0e0; transition: all 0.3s ease;" onmouseenter="this.style.borderColor='#2e7d32'" onmouseleave="this.style.borderColor='#e0e0e0'">
+                                <input type="radio" name="type_signalement" value="Violation des droits humains" required style="accent-color: #2e7d32;">
+                                <span>⚖️ Violation des droits humains</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; padding: 12px 15px; background: #f9fafb; border-radius: 10px; cursor: pointer; border: 2px solid #e0e0e0; transition: all 0.3s ease;" onmouseenter="this.style.borderColor='#2e7d32'" onmouseleave="this.style.borderColor='#e0e0e0'">
+                                <input type="radio" name="type_signalement" value="Victime d'accident de route" required style="accent-color: #2e7d32;">
+                                <span>🚑 Victime d'accident de route</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; padding: 12px 15px; background: #f9fafb; border-radius: 10px; cursor: pointer; border: 2px solid #e0e0e0; transition: all 0.3s ease;" onmouseenter="this.style.borderColor='#2e7d32'" onmouseleave="this.style.borderColor='#e0e0e0'">
+                                <input type="radio" name="type_signalement" value="Procédure judiciaire" required style="accent-color: #2e7d32;">
+                                <span>⚖️ Procédure judiciaire</span>
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; padding: 12px 15px; background: #f9fafb; border-radius: 10px; cursor: pointer; border: 2px solid #e0e0e0; transition: all 0.3s ease;" onmouseenter="this.style.borderColor='#2e7d32'" onmouseleave="this.style.borderColor='#e0e0e0'">
+                                <input type="radio" name="type_signalement" value="Demande d'indemnisation" required style="accent-color: #2e7d32;">
+                                <span>💰 Demande d'indemnisation</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Nom complet -->
+                    <div style="margin-bottom: 20px;">
+                        <label for="nom_complet" style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 8px; font-size: 16px;">
+                            Nom complet <span style="color: #c62828;">*</span>
+                        </label>
+                        <input type="text" id="nom_complet" name="nom_complet" required placeholder="Ex: Caleb Dodji TOSSENOU" 
+                            style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 15px; transition: all 0.3s ease; outline: none;"
+                            onfocus="this.style.borderColor='#2e7d32'; this.style.boxShadow='0 0 0 3px rgba(46,125,50,0.1)'"
+                            onblur="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+                    </div>
+
+                    <!-- Téléphone -->
+                    <div style="margin-bottom: 20px;">
+                        <label for="telephone" style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 8px; font-size: 16px;">
+                            Téléphone <span style="color: #c62828;">*</span>
+                        </label>
+                        <input type="tel" id="telephone" name="telephone" required placeholder="Ex: +229 66 47 38 99"
+                            style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 15px; transition: all 0.3s ease; outline: none;"
+                            onfocus="this.style.borderColor='#2e7d32'; this.style.boxShadow='0 0 0 3px rgba(46,125,50,0.1)'"
+                            onblur="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+                    </div>
+
+                    <!-- Email (FACULTATIF) -->
+                    <div style="margin-bottom: 20px;">
+                        <label for="email" style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 8px; font-size: 16px;">
+                            Email <span style="color: #999; font-weight: normal; font-size: 13px;">(facultatif)</span>
+                        </label>
+                        <input type="email" id="email" name="email" placeholder="Ex: votre.email@gmail.com"
+                            style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 15px; transition: all 0.3s ease; outline: none;"
+                            onfocus="this.style.borderColor='#2e7d32'; this.style.boxShadow='0 0 0 3px rgba(46,125,50,0.1)'"
+                            onblur="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+                    </div>
+
+                    <!-- Localisation -->
+                    <div style="margin-bottom: 20px;">
+                        <label for="localisation" style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 8px; font-size: 16px;">
+                            Ville / Commune <span style="color: #c62828;">*</span>
+                        </label>
+                        <input type="text" id="localisation" name="localisation" required placeholder="Ex: Porto-Novo, Cotonou, Parakou..."
+                            style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 15px; transition: all 0.3s ease; outline: none;"
+                            onfocus="this.style.borderColor='#2e7d32'; this.style.boxShadow='0 0 0 3px rgba(46,125,50,0.1)'"
+                            onblur="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+                    </div>
+
+                    <!-- Type d'abus (spécifique Bénin) -->
+                    <div style="margin-bottom: 20px;">
+                        <label for="type_abus" style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 8px; font-size: 16px;">
+                            Nature de l'abus <span style="color: #c62828;">*</span>
+                        </label>
+                        <select id="type_abus" name="type_abus" required
+                            style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 15px; transition: all 0.3s ease; outline: none; background: #ffffff; cursor: pointer;"
+                            onfocus="this.style.borderColor='#2e7d32'; this.style.boxShadow='0 0 0 3px rgba(46,125,50,0.1)'"
+                            onblur="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'">
+                            <option value="">-- Sélectionnez le type d'abus --</option>
+                            <optgroup label="Violations des droits humains">
+                                <option value="Violence physique">Violence physique</option>
+                                <option value="Violence psychologique">Violence psychologique</option>
+                                <option value="Violence basée sur le genre (VBG)">Violence basée sur le genre (VBG)</option>
+                                <option value="Mariage forcé">Mariage forcé</option>
+                                <option value="Violence sexuelle">Violence sexuelle</option>
+                                <option value="Harcèlement">Harcèlement</option>
+                                <option value="Discrimination ethnique">Discrimination ethnique</option>
+                                <option value="Discrimination religieuse">Discrimination religieuse</option>
+                                <option value="Travail forcé">Travail forcé</option>
+                                <option value="Traite des personnes">Traite des personnes</option>
+                                <option value="Violation droit du travail">Violation du droit du travail</option>
+                                <option value="Expulsion forcée">Expulsion forcée</option>
+                                <option value="Confiscation de terres">Confiscation de terres</option>
+                                <option value="Violation droit foncier">Violation du droit foncier</option>
+                                <option value="Abus policier">Abus policier</option>
+                                <option value="Détention arbitraire">Détention arbitraire</option>
+                                <option value="Violation droit à l'éducation">Violation du droit à l'éducation</option>
+                                <option value="Violation droit à la santé">Violation du droit à la santé</option>
+                            </optgroup>
+                            <optgroup label="Accidents et sinistres">
+                                <option value="Accident de route">Accident de route</option>
+                                <option value="Accident de travail">Accident de travail</option>
+                                <option value="Sinistre (incendie, inondation)">Sinistre (incendie, inondation)</option>
+                                <option value="Dommage matériel">Dommage matériel</option>
+                            </optgroup>
+                            <optgroup label="Procédures judiciaires">
+                                <option value="Litige foncier">Litige foncier</option>
+                                <option value="Litige commercial">Litige commercial</option>
+                                <option value="Litige familial">Litige familial</option>
+                                <option value="Litige successoral">Litige successoral</option>
+                                <option value="Procédure administrative">Procédure administrative</option>
+                            </optgroup>
+                            <optgroup label="Indemnisation">
+                                <option value="Demande indemnisation accident">Demande d'indemnisation - Accident</option>
+                                <option value="Demande indemnisation sinistre">Demande d'indemnisation - Sinistre</option>
+                                <option value="Demande indemnisation travail">Demande d'indemnisation - Travail</option>
+                            </optgroup>
+                            <option value="Autre">Autre (à préciser)</option>
+                        </select>
+                    </div>
+
+                    <!-- Description -->
+                    <div style="margin-bottom: 25px;">
+                        <label for="description" style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 8px; font-size: 16px;">
+                            Description des faits <span style="color: #c62828;">*</span>
+                        </label>
+                        <textarea id="description" name="description" required rows="5" placeholder="Décrivez les faits en détail : date, lieu, personnes impliquées, nature de l'abus..."
+                            style="width: 100%; padding: 14px 18px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 15px; transition: all 0.3s ease; outline: none; resize: vertical; font-family: inherit;"
+                            onfocus="this.style.borderColor='#2e7d32'; this.style.boxShadow='0 0 0 3px rgba(46,125,50,0.1)'"
+                            onblur="this.style.borderColor='#e0e0e0'; this.style.boxShadow='none'"></textarea>
+                    </div>
+
+                    <!-- Urgence -->
+                    <div style="margin-bottom: 25px;">
+                        <label style="display: block; font-weight: bold; color: #1b5e20; margin-bottom: 10px; font-size: 16px;">
+                            Niveau d'urgence <span style="color: #c62828;">*</span>
+                        </label>
+                        <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                            <label style="display: flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 25px; cursor: pointer; border: 2px solid #4caf50; color: #4caf50; transition: all 0.3s ease;">
+                                <input type="radio" name="urgence" value="Faible" required style="accent-color: #4caf50;"> 🟢 Faible
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 25px; cursor: pointer; border: 2px solid #f39c12; color: #f39c12; transition: all 0.3s ease;">
+                                <input type="radio" name="urgence" value="Moyen" required style="accent-color: #f39c12;"> 🟡 Moyen
+                            </label>
+                            <label style="display: flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 25px; cursor: pointer; border: 2px solid #c62828; color: #c62828; transition: all 0.3s ease;">
+                                <input type="radio" name="urgence" value="Élevé" required style="accent-color: #c62828;"> 🔴 Élevé (Urgent)
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Consentement -->
+                    <div style="margin-bottom: 25px; padding: 15px; background: #f9fafb; border-radius: 10px; border-left: 4px solid #f39c12;">
+                        <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 14px; color: #555;">
+                            <input type="checkbox" name="consentement" required style="margin-top: 3px; accent-color: #2e7d32;">
+                            <span>Je certifie que les informations fournies sont exactes. J'accepte que l'ONG AV/AJAS utilise ces données pour traiter mon signalement et me contacter si nécessaire.</span>
+                        </label>
+                    </div>
+
+                    <!-- Bouton d'envoi -->
+                    <button type="submit" id="submitBtn" 
+                        style="width: 100%; padding: 16px; background: linear-gradient(135deg, #c62828 0%, #e53935 100%); color: #ffffff; border: none; border-radius: 12px; font-size: 18px; font-weight: bold; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 5px 20px rgba(198,40,40,0.3);"
+                        onmouseenter="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 30px rgba(198,40,40,0.5)'"
+                        onmouseleave="this.style.transform='translateY(0)'; this.style.boxShadow='0 5px 20px rgba(198,40,40,0.3)'">
+                        🚨 ENVOYER LE SIGNALEMENT
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ===== SCRIPT DU FORMULAIRE (SUPABASE) ===== -->
+<script>
+// =============================================
+// CONFIGURATION SUPABASE - À MODIFIER AVEC VOS PROPRES CLÉS
+// =============================================
+const SUPABASE_URL = 'https://votre-projet.supabase.co'; // REMPLACEZ par votre URL Supabase
+const SUPABASE_ANON_KEY = 'votre-clé-anon'; // REMPLACEZ par votre clé anon Supabase
+const TABLE_NAME = 'signalements'; // Nom de votre table dans Supabase
+
+// Fonction pour gérer la soumission du formulaire
+async function handleSubmit(event) {
+    event.preventDefault();
+    
+    // Cacher les messages précédents
+    document.getElementById('formSuccess').style.display = 'none';
+    document.getElementById('formError').style.display = 'none';
+    
+    // Désactiver le bouton pendant l'envoi
+    const submitBtn = document.getElementById('submitBtn');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '⏳ Envoi en cours...';
+    submitBtn.style.opacity = '0.7';
+    
+    // Récupérer les données du formulaire
+    const formData = {
+        type_signalement: document.querySelector('input[name="type_signalement"]:checked')?.value,
+        nom_complet: document.getElementById('nom_complet').value.trim(),
+        telephone: document.getElementById('telephone').value.trim(),
+        email: document.getElementById('email').value.trim() || null,
+        localisation: document.getElementById('localisation').value.trim(),
+        type_abus: document.getElementById('type_abus').value,
+        description: document.getElementById('description').value.trim(),
+        urgence: document.querySelector('input[name="urgence"]:checked')?.value,
+        consentement: document.querySelector('input[name="consentement"]').checked,
+        date_soumission: new Date().toISOString(),
+        statut: 'Nouveau'
+    };
+    
+    // Validation supplémentaire
+    if (formData.nom_complet.length < 3) {
+        showError('Veuillez entrer un nom complet valide (minimum 3 caractères).');
+        resetButton(submitBtn, originalText);
+        return;
+    }
+    
+    if (formData.telephone.length < 8) {
+        showError('Veuillez entrer un numéro de téléphone valide.');
+        resetButton(submitBtn, originalText);
+        return;
+    }
+    
+    if (formData.description.length < 20) {
+        showError('Veuillez décrire les faits avec plus de détails (minimum 20 caractères).');
+        resetButton(submitBtn, originalText);
+        return;
+    }
+    
+    try {
+        // Envoyer à Supabase
+        const response = await fetch(`${SUPABASE_URL}/rest/v1/${TABLE_NAME}`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'apikey': SUPABASE_ANON_KEY,
+                'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
+                'Prefer': 'return=minimal'
+            },
+            body: JSON.stringify(formData)
+        });
+        
+        if (response.ok) {
+            // Succès
+            document.getElementById('denonciationForm').style.display = 'none';
+            document.getElementById('formSuccess').style.display = 'block';
+            document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth' });
+        } else {
+            const errorData = await response.json();
+            showError('Erreur lors de l\'envoi : ' + (errorData.message || 'Veuillez réessayer.'));
+            resetButton(submitBtn, originalText);
+        }
+    } catch (error) {
+        console.error('Erreur:', error);
+        
+        // Mode dégradé : stockage local si Supabase n'est pas configuré
+        if (SUPABASE_URL.includes('votre-projet')) {
+            // Stocker dans le localStorage comme solution temporaire
+            const existingData = JSON.parse(localStorage.getItem('signalements_ong') || '[]');
+            formData.id = Date.now();
+            existingData.push(formData);
+            localStorage.setItem('signalements_ong', JSON.stringify(existingData));
+            
+            document.getElementById('denonciationForm').style.display = 'none';
+            document.getElementById('formSuccess').style.display = 'block';
+            document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth' });
+            
+            console.log('⚠️ Supabase non configuré. Données stockées localement.');
+            console.log('Données sauvegardées :', formData);
+        } else {
+            showError('Erreur de connexion au serveur. Veuillez vérifier votre connexion internet et réessayer.');
+            resetButton(submitBtn, originalText);
+        }
+    }
+}
+
+function showError(message) {
+    const errorDiv = document.getElementById('formError');
+    document.getElementById('formErrorMessage').textContent = message;
+    errorDiv.style.display = 'block';
+    errorDiv.scrollIntoView({ behavior: 'smooth' });
+}
+
+function resetButton(btn, originalText) {
+    btn.disabled = false;
+    btn.innerHTML = originalText;
+    btn.style.opacity = '1';
+}
+
+function resetForm() {
+    document.getElementById('denonciationForm').reset();
+    document.getElementById('denonciationForm').style.display = 'block';
+    document.getElementById('formSuccess').style.display = 'none';
+    document.getElementById('formError').style.display = 'none';
+    window.scrollTo({ top: document.getElementById('denonciationForm').offsetTop - 100, behavior: 'smooth' });
+}
+</script>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-col">
+                <h3>ONG Arbre de Vie</h3>
+                <p><strong>ORGANISATION NON GOUVERNEMENTALE ARBRE DE VIE/ ASSOCIATION JUSTICE ET ACTION SOCIALE (ONG AV/ AJAS)</strong></p>
+                <p>Agir pour les Droits Humains, Réussir Ensemble</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>📍 Adresse : Siège social: Porto-Novo ; Quartier: Gbinkouè, 4ème arrondissement; Département de l'Ouémé</p>
+                <p>📞 Téléphone : +229 66 47 38 99 / +229 0158141590</p>
+                <p>✉️ Email : avajass2018@gmail.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programmes.html">Nos Programmes</a></li>
+                    <li><a href="actualites.html">Actualités</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Nos Réseaux Sociaux</h3>
+                <div class="footer-social-icons">
+                    <a href="https://www.facebook.com/profile.php?id=100066903292118" target="_blank">
+                        <img src="https://i.postimg.cc/d00qh1kL/Sans-titre-24-mai-2026-a-12-35-02-(3).png" alt="Facebook">
+                    </a>
+                    <a href="https://www.tiktok.com/@avajas5" target="_blank">
+                        <img src="https://i.postimg.cc/qq2rP6S0/Sans-titre-24-mai-2026-a-12-35-02-(4).png" alt="TikTok">
+                    </a>
+                    <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BMoX2PYGiT3OwgxQaG8v6tQ%3D%3D" target="_blank">
+                        <img src="https://i.postimg.cc/dV5FcYWz/Sans-titre-24-mai-2026-a-12-35-02-(1).png" alt="LinkedIn">
+                    </a>
+                    <a href="https://www.youtube.com/@avajas8501" target="_blank">
+                        <img src="https://i.postimg.cc/vZqJSvTm/edited-photo.png" alt="YouTube">
+                    </a>
+                    <a href="https://www.instagram.com/avajass2018/" target="_blank">
+                        <img src="https://i.postimg.cc/bvSBVc4H/Sans-titre-24-mai-2026-a-12-35-02-(2).png" alt="Instagram">
+                    </a>
+                    <a href="https://api.whatsapp.com/send/?phone=22966473899&text&type=phone_number&app_absent=0" target="_blank">
+                        <img src="https://i.postimg.cc/FHdpNbGx/Sans-titre-24-mai-2026-a-12-35-02.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom">
+            <p>©2026 ONG Arbre de Vie / AJAS. Conçu et développé par FCD CONSULTING. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
